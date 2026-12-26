@@ -116,8 +116,10 @@ and above by default. It never logs the key, the token or the user id.
 `PrivacyInfo.xcprivacy` ships with the package: no tracking, no tracking
 domains, no required-reason APIs. Collected, linked to the user, not used for
 tracking, for analytics: a device ID (the random install reference),
-advertising data (the AdServices token) and a user ID (only when you call
-`setUserId`). Declare the same in your App Store privacy answers.
+advertising data (the AdServices token), a user ID (only when you call
+`setUserId`) and other data types (app version and build, iOS version, device
+model, locale and first-launch time). Declare the same in your App Store
+privacy answers.
 
 ## Testing against your own API
 
